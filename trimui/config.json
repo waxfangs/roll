@@ -1,0 +1,6 @@
+{
+    "label": "ROLL",
+    "icon": "icon.png",
+    "launch": "launch.sh",
+    "description": "Press a button, the MicroFreak gets a new random sound"
+}
